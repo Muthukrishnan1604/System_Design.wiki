@@ -27,4 +27,16 @@ Horizontal Scaling is **increasing the number of computers**
 ## Vertical Scaling:
 Vertical Scaling is **increasing the processing power of single computer** [ i.e RAM, Storage ]
 
+## Difference between Horizontal Scaling and Vertical Scaling
+
+Horizontal Scaling | Vertical Scaling
+-- | --
+Load Balancing required to switching between multiple machines | Not required any Load Balancers
+RESILIENT [ Even one machine fails we can route users to other available machines ] | Single Point of Failure [ i.e If power outage or any disaster we can't route the user to another machine ]
+Network Calls [ Remote processing calls ] | Inter Process communication [ Calls will happen internally which is fast ]
+Data Inconsistency | Consistent [ The data is going to be available in the single machine ]
+Scales well [ We can able to increase more number of machines ] | Hardware Limit [ We can't extend the RAM / Storage after some limit in a single server ]
+
+<br>
+
 <img width="533" alt="image" src="https://github.com/Muthukrishnan1604/System_Design/assets/72067189/1c540d17-e0f7-43b7-a664-9fa8a45f4c5a">
