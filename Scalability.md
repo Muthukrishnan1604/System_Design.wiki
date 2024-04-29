@@ -20,3 +20,11 @@ We have two types of scaling:
 
 1. **Horizontal Scaling**
 2. **Vertical Scaling**  
+
+## Horizontal Scaling:
+Horizontal Scaling is **increasing the number of computers**
+
+## Vertical Scaling:
+Vertical Scaling is **increasing the processing power of single computer** [ i.e RAM, Storage ]
+
+<img width="533" alt="image" src="https://github.com/Muthukrishnan1604/System_Design/assets/72067189/1c540d17-e0f7-43b7-a664-9fa8a45f4c5a">
